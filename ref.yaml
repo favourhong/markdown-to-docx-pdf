@@ -1,0 +1,41 @@
+---
+author: FavourHong[^1]
+# 作者
+title: 禀赋效应与地权征收心理溢价：机制分析、数据检验与治理路径
+# 文章总标题
+subtitle: —— 下面部分文字与其标题不符（仅作演示莫深究）
+# 文章副标题
+date: 2021-04-15 
+# 写作日期
+bibliography: [./ref.bib]
+# VScode 扩展：Pandoc Citer 定义的引文路径
+toc: true
+# 是否生成目录
+toc-title: "目录"
+# 目录的标题
+figureTitle: "图 "
+# 引用时图片显示的文字，默认“Fig”
+tableTitle: "表 "
+# 同上
+tableTemplate: "$$tableTitle$$ $$i$$ $$t$$"
+# 表格模板（不定义的话默认中间有冒号）
+figureTemplate: "$$figureTitle$$ $$i$$ $$t$$"
+# 同上
+# 下面三个指的是图表公式的前缀
+figPrefix: 
+  - "图"
+eqnPrefix: 
+  - "公式"
+tblPrefix: 
+  - "表"
+# chaptersDept: 3
+# autoSectionLabels: True
+# cref: False
+# chapters: True
+# codeBlockCaptions: True
+# CJKmainfont: SimSun
+# mainfont: Times New Roman
+# papersize: A5
+---
+
+[^1]: FavourHong，女，汉族，山东财经大学本科生，邮箱：20170237402@mail.sdufe.edu.cn。
